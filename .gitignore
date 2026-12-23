@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# Données saisies dans l'app (propres à chaque installation)
+data/registre_decisions.csv
+data/parametres_centre.json
+# Jeu de données Mendeley : à télécharger à la main (voir README)
+data/Dataset Clean.xlsx

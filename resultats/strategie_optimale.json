@@ -1,0 +1,17 @@
+{
+  "description": "J5, sauf J3 si 1 embryon(s) ou moins ; congélation totale (freeze-all) ; SET, sauf 2 embryons (DET) : âge ≥ 42 ans",
+  "parametres": {
+    "seuil_j3": 1,
+    "seuil_freeze_all": 0,
+    "age_det": 42,
+    "det_apres_echecs": 99,
+    "det_si_pas_top": false
+  },
+  "score_entrainement": 0.3633136,
+  "score_validation": 0.34130279999999996,
+  "poids": {
+    "jumeaux": 1.0,
+    "transferts": 0.02,
+    "cout": 0.05
+  }
+}
